@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Arun Portfolio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+}
+
+nav{
+background:#020617;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+header{
+text-align:center;
+padding:120px 20px;
+}
+
+h1{
+font-size:50px;
+}
+
+.typing{
+color:#38bdf8;
+font-size:22px;
+}
+
+.btn{
+padding:12px 20px;
+background:#38bdf8;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.social a{
+color:#38bdf8;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="projects.html">Projects</a>
+</nav>
+
+<header>
+
+<h1>Arun G K</h1>
+<h2>Artificial Intelligence & Data Science Student | 2nd Year </h2>
+<h2>Kongunadu College of Engineering & Technology </h2>
+
+<div class="typing">
+<span id="typing"></span>
+</div>
+
+<br><br>
+
+<a href="resume.pdf">
+<button class="btn">Download Resume</button>
+</a>
+
+<br><br>
+
+<div class="social">
+
+<a href="https://github.com/Arun060107" target="_blank">GitHub</a>
+
+|
+
+<a href="https://www.linkedin.com/in/arungk6174" target="_blank">LinkedIn</a>
+
+|
+
+<a href="mailto:arungk13674@gmail.com">Email</a>
+
+</div>
+
+</header>
+
+<script>
+
+const text = ["AI Student","Developer","Data Scientist","UI/UX Designer"]
+
+let count = 0
+let index = 0
+
+function type(){
+
+let current = text[count]
+
+document.getElementById("typing").textContent =
+current.slice(0, ++index)
+
+if(index == current.length){
+count++
+index=0
+}
+
+if(count == text.length){
+count=0
+}
+
+setTimeout(type,120)
+
+}
+
+type()
+
+</script>
+
+</body>
+</html>
